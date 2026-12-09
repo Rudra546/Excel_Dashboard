@@ -40,14 +40,6 @@ Top Products & Categories: Ranking of best-selling product lines by both volume 
 
 Customer Segment Analysis: Breakdown of revenue share across distinct customer groups (e.g., Corporate, Consumer, Home Office).
 
-📂 Repository Structure
-
-├── RudraPatel_Excel_Dashboard.xlsx   # Main Excel workbook (Data, Pivot Tables, & Dashboard)
-├── screenshots/                      # Folder containing preview images of the dashboard
-│   └── dashboard_preview.png         # Full-screen preview of the interactive dashboard
-└── README.md                         # Project documentation
-
-
 🚀 How to Use
 
 Download the File: Clone this repository or download RudraPatel_Excel_Dashboard.xlsx directly.
